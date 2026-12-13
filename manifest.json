@@ -1,0 +1,27 @@
+{
+  "name": "ザセキヒョウカ｜座席表で授業中の見とり",
+  "short_name": "ザセキヒョウカ",
+  "description": "座席（行×列）に名簿を配置（ドラッグで入れかえ）。授業中は、記録の種類（発言・発表・よい考え・質問・協力・手立て要・忘れ物 など、自分で編集可）を選んで座席をタップ。長押しで A/B/C やメモ付き。その時間の記録数が座席に表示され、今日ま",
+  "id": "/zaseki-hyoka/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#b45309",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
